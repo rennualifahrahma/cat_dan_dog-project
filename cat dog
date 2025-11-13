@@ -1,0 +1,62 @@
+<html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Float</title>
+    <style>
+        div{
+            display: inline-block;
+            width: 40%;
+        }
+
+        p {
+            font-size: 2em;
+        }
+
+        .cat{
+            float: left;
+            background-color:bisque;
+        }
+
+        .dog{
+            float: width;
+            background-color: beige;
+        }
+
+        img{
+            float: left;
+        }
+
+        footer{
+            clear: both;
+            text-align: center;
+            background-color:brown
+        }
+    </style>
+</head>        
+<body>
+    <div class="cat">
+        <h2>CatCSS</h2>
+
+        <img src="dudung.jpg" alt="dudung comel" width="200" height="150"/>
+        <p class="first-paragraph">Dudung is a charming cat who never fails to capture attention.
+             With his innocent face, soft fur, and often silly expressions, he's a source of daily amusement.
+             He loves sleeping in strange spots—tiny boxes, piles of clothes, even the sink. Sometimes,
+             he dashes across the room for no reason at all, then stops and pretends nothing happened.</p>
+    </div>
+
+    <div class="dog">
+        <h2>DogCSS</h2>
+        <img src="https://cdn.idntimes.com/content-images/post/20160416/al7-5b5c475933dda7accd36cc0102c332c9.jpg" alt="cute dog" width="200" height="150">
+        <p class="second-paragraph">In this photo, three dogs instantly steal the spotlight. 
+            Though each of them is different, they're perfectly in sync. One looks full of energy, 
+            ready to dash off at any moment. The second sits calmly, like a wise little observer.
+             The third has a mischievous expression, as if it just pulled off something funny.</p>
+   </div>
+    
+    <footer>Copyright. This is the footer</footer>
+</body>
+
+</html>

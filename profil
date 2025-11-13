@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Pribadi Saya</title>
+
+  <style>
+    /* === STYLE UMUM === */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #333;
+      margin: 20px;
+    }
+
+    h1 {
+      color: #005f99;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #007acc;
+      margin-top: 30px;
+      border-bottom: 2px solid #007acc;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+
+    /* === PARAGRAF IDENTITAS === */
+    .info {
+      background-color: #e6f2ff;
+      padding: 8px;
+      border-left: 5px solid #007acc;
+      width: 300px;
+      margin-bottom: 8px;
+    }
+
+    /* === TABEL BIODATA === */
+    table {
+      border-collapse: collapse;
+      margin-top: 10px;
+      width: 50%;
+    }
+    th, td {
+      border: 1px solid #007acc;
+      padding: 8px;
+    }
+    th {
+      background-color: #cce6ff;
+      text-align: left;
+    }
+
+    /* === LIST HOBI === */
+    ul, ol {
+      margin-left: 20px;
+    }
+
+    /* === FORM === */
+    form {
+      background-color: #e6f2ff;
+      padding: 15px;
+      width: 300px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    input[type="text"] {
+      width: 95%;
+      padding: 5px;
+      margin: 5px 0;
+      border: 1px solid #007acc;
+      border-radius: 3px;
+    }
+    input[type="radio"], input[type="checkbox"] {
+      margin-right: 5px;
+    }
+    input[type="submit"] {
+      background-color: #007acc;
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background-color: #005f99;
+    }
+
+    /* === GAMBAR PROFIL === */
+    img {
+      margin-top: 15px;
+      border-radius: 10px;
+      border: 2px solid #007acc;
+      display: block;
+    }
+  </style>
+</head>
+s<body>
+
+  <h1 id="judul" title="Profil Pribadi Saya">Profil Pribadi Saya</h1>
+
+  <p class="info" title="Nama Lengkap">Nama: RahmaNiar</p>
+  <p class="info" title="NIM Mahasiswa">NIM: 246270018</p>
+  <p class="info" title="Hobi Saya">Hobi: Membaca dan Menulis</p>
+
+  <h2>Biodata</h2>
+  <table border="1" cellpadding="5" cellspacing="0">
+    <tr><th>Nama</th><td>RahmaNiar</td></tr>
+    <tr><th>Tgl Lahir</th><td>17 Jun 2005</td></tr>
+    <tr><th>Alamat</th><td>Palu</td></tr>
+    <tr><th>Email</th><td>n10gz.com</td></tr>
+  </table>
+
+  <h2>Hobi Favorit</h2>
+  <ul>
+    <li>Membaca</li>
+    <li>Menulis</li>
+    <li>Bersepeda</li>
+  </ul>
+  <ol>
+    <li>Belajar</li>
+    <li>Menonton</li>
+    <li>Jalan-jalan</li>
+  </ol>
+
+  <h2>Formulir</h2>
+  <form action="#" method="post">
+    Nama: <input type="text" name="nama"><br><br>
+    Email: <input type="text" name="email"><br><br>
+
+    Jenis Kelamin:<br>
+    <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+    <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+
+    Hobi:<br>
+    <input type="checkbox" name="hobi" value="Membaca"> Membaca
+    <input type="checkbox" name="hobi" value="Menulis"> Menulis
+    <input type="checkbox" name="hobi" value="Olahraga"> Olahraga<br><br>
+
+    <input type="submit" value="Kirim">
+  </form>
+
+  <h2>Foto Profil</h2>
+  <img src="niochan.jpg" alt="Foto Profil" width="200" height="200" title="Foto Saya">
+
+</body>
+</html>
